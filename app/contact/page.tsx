@@ -298,7 +298,7 @@ export default function ContactPage() {
                   Primary Gujarat Studio HQ
                 </span>
                 <h3 className="text-2xl font-black text-stone-900 pt-1">GritWit Academy (Gujarat)</h3>
-                <p className="text-xs text-stone-500">Cognitive Enrichment & Pedagogical Innovation Center</p>
+                <p className="text-xs text-stone-500">Learning Studio & Creative Thinking Space</p>
               </div>
 
               <div className="space-y-3.5 text-xs sm:text-sm text-stone-600">

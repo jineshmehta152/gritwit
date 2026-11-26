@@ -21,7 +21,7 @@ export function Footer() {
             <div className="lg:col-span-2 space-y-4">
               <GritwitLogo variant="white" />
               <p className="text-stone-400 text-sm leading-relaxed max-w-sm">
-                GritWit is a premium cognitive enrichment programme for children aged 6–9. We don&apos;t just focus on getting the right answer — we help children understand how to think their way towards it.
+                GritWit is a thoughtful, playful learning space for children aged 6–9, created by an educator. We help children slow down, explore clues, and learn how to think for themselves.
               </p>
               <div className="flex items-center gap-3 bg-stone-900/90 p-3 rounded-2xl border border-stone-800 w-fit">
                 <WittyMascot className="w-10 h-10" expression="celebrate" animate={false} />

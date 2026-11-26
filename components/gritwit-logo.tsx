@@ -31,7 +31,7 @@ export function GritwitLogo({
         </div>
         {variant !== 'compact' && (
           <span className={`text-[10px] tracking-wider font-semibold uppercase ${isWhite ? 'text-slate-300' : 'text-slate-500'}`}>
-            Cognitive Enrichment
+            Playful Thinking Space
           </span>
         )}
       </div>

@@ -8,7 +8,7 @@ export function FloatingWhatsApp() {
 
   const phoneNumber = "919429902012" // Official educator contact
   const message = encodeURIComponent(
-    "Hello GritWit Team! I am interested in learning more about the cognitive enrichment programme for my child (Ages 6–9)."
+    "Hello GritWit Team! I am interested in learning more about the thinking sessions for my child (Ages 6–9)."
   )
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`
 
