@@ -130,7 +130,7 @@ export function Footer() {
 
           {/* Bottom Bar */}
           <div className="pt-8 mt-8 border-t border-stone-800 text-xs text-stone-500 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>© {new Date().getFullYear()} GritWit Academy. All rights reserved. Where thinking skills meet human values.</p>
+            <p>© {new Date().getFullYear()} GritWit. All rights reserved. Where thinking skills meet human values.</p>
             <div className="flex items-center gap-6">
               <Link href="/terms" className="hover:text-stone-400 transition-colors">Terms of Service</Link>
               <Link href="/privacy" className="hover:text-stone-400 transition-colors">Privacy Policy</Link>

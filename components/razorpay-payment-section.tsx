@@ -105,7 +105,7 @@ export function RazorpayPaymentSection() {
           key: orderData.key_id,
           amount: orderData.amount,
           currency: orderData.currency,
-          name: "GritWit Academy",
+          name: "GritWit",
           description: currentPlan.name,
           image: "/favicon.ico",
           order_id: orderData.id,
