@@ -45,7 +45,7 @@ export default function HomePage() {
 
               {/* Conversational Subtitle */}
               <p className="text-base sm:text-lg text-stone-700 leading-relaxed font-normal">
-                Where curious young minds learn to solve tricky puzzles, ask great questions, and build unshakeable confidence through <strong>20 joyful, mentor-led sessions</strong>.
+                A space where curious young minds sharpen their thinking, solve problems, ask questions and grow in confidence through joyful, mentor-led learning.
               </p>
 
               {/* CTA Buttons: Contact and Program */}
@@ -64,22 +64,6 @@ export default function HomePage() {
                     <span>Explore 20 Sessions</span>
                   </Button>
                 </Link>
-              </div>
-
-              {/* Trust Indicators */}
-              <div className="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-5 text-xs text-stone-600 font-semibold">
-                <div className="flex items-center gap-1.5 bg-white/80 px-3 py-1.5 rounded-full border border-stone-200/80 shadow-2xs">
-                  <CheckCircle2 className="w-4 h-4 text-teal-600" />
-                  <span>Small Pods (4–6 Thinkers)</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/80 px-3 py-1.5 rounded-full border border-stone-200/80 shadow-2xs">
-                  <CheckCircle2 className="w-4 h-4 text-teal-600" />
-                  <span>Hands-on Puzzles & Games</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/80 px-3 py-1.5 rounded-full border border-stone-200/80 shadow-2xs">
-                  <CheckCircle2 className="w-4 h-4 text-teal-600" />
-                  <span>Measurable Growth Reports</span>
-                </div>
               </div>
 
             </div>
@@ -109,18 +93,6 @@ export default function HomePage() {
                   </div>
                 </div>
 
-                {/* 4 Pillars pill bar in bright sunny colors */}
-                <div className="grid grid-cols-2 gap-2 mt-3 text-xs">
-                  <div className="p-2.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 text-center shadow-2xs">
-                    <span className="font-black block text-[11px]">Critical Thinking</span>
-                    <span className="text-[10px] text-teal-700">Ask • Connect Clues</span>
-                  </div>
-                  <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-center shadow-2xs">
-                    <span className="font-black block text-[11px]">Logical Reasoning</span>
-                    <span className="text-[10px] text-amber-800">Patterns • Deduction</span>
-                  </div>
-                </div>
-
               </div>
             </div>
 
@@ -134,18 +106,7 @@ export default function HomePage() {
       {/* 2. ABOUT SECTION DIRECTLY BELOW HERO */}
       <AboutGritWitSection />
 
-      {/* 3. PROGRAMS OVERVIEW (4-Column Modern Cards) */}
-      <SkillsOverviewSection />
-
-      {/* 4. INTERACTIVE TRY-IT-OUT PUZZLE */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <InteractiveThinkingPuzzle />
-      </section>
-
-      {/* 5. PROGRAMME JOURNEY SECTION (How The GritWit Journey Unfolds) */}
-      <ProgrammeJourneySection />
-
-      {/* 6. MEET THE EDUCATOR / FOUNDER */}
+      {/* 3. WHO IS THE EDUCATOR / MEET THE FOUNDER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-gradient-to-br from-amber-50/90 via-orange-50/40 to-teal-50/60 rounded-3xl p-8 sm:p-12 border border-amber-200/80 shadow-lg">
           <div className="flex flex-col lg:flex-row items-center gap-10">
@@ -153,7 +114,7 @@ export default function HomePage() {
               <div className="w-52 h-52 sm:w-60 sm:h-60 rounded-3xl overflow-hidden border-4 border-white shadow-xl bg-amber-100">
                 <img
                   src="/gritwit/educator-founder.jpg"
-                  alt="GritWit Educator and Founder"
+                  alt="Miloni Makwana - Founder, GritWit"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -161,23 +122,43 @@ export default function HomePage() {
 
             <div className="space-y-4 text-center lg:text-left flex-1">
               <span className="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1.5 rounded-full border border-amber-300">
-                A Note From Our Educator
+                Who is the Educator?
               </span>
-              <h3 className="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">
-                Designed for How Children Really Learn & Wonder
-              </h3>
+              <div>
+                <h3 className="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">
+                  Meet Miloni Makwana
+                </h3>
+                <p className="text-sm font-bold text-amber-800 mt-1">
+                  Founder, GritWit | Educator | Lifelong Learner
+                </p>
+              </div>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
-                &ldquo;Too often, children are rushed into finding the single &apos;right answer&apos;. When they face a tricky puzzle, they feel nervous because they haven&apos;t been shown the fun of exploring clues. At GritWit, we turn that uncertainty into an exciting adventure—where guessing, testing ideas, and laughing through puzzles is how real confidence is built.&rdquo;
+                With over five years of experience working closely with children across different age groups, a Bachelor&rsquo;s in Political Science, and a Master&rsquo;s in Education from TISS, Mumbai, Miloni currently teaches at Riverside School, Ahmedabad. Her professional development includes Harvard coursework, alongside facilitating teacher development and parent workshops. She created GritWit so children don&rsquo;t just learn answers—they develop the ability to find them.
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs font-bold text-stone-700">
-                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-amber-200 shadow-2xs">Hands-on Puzzle Solving</span>
-                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-teal-200 shadow-2xs">Curiosity over Memorization</span>
-                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-amber-200 shadow-2xs">Confidence & Character Building</span>
+                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-amber-200 shadow-2xs">M.A. Education, TISS Mumbai</span>
+                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-teal-200 shadow-2xs">Riverside School, Ahmedabad</span>
+                <span className="bg-white px-3.5 py-1.5 rounded-xl border border-amber-200 shadow-2xs">Harvard Coursework</span>
+                <Link href="/about" className="inline-flex items-center gap-1 text-teal-700 hover:text-teal-800 font-extrabold px-2 py-1">
+                  <span>Read Full Story</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      {/* 4. PROGRAMS OVERVIEW (4-Column Modern Cards) */}
+      <SkillsOverviewSection />
+
+      {/* 5. INTERACTIVE TRY-IT-OUT PUZZLE */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <InteractiveThinkingPuzzle />
+      </section>
+
+      {/* 6. PROGRAMME JOURNEY SECTION (How The GritWit Journey Unfolds) */}
+      <ProgrammeJourneySection />
 
       {/* 7. PARENT REVIEWS SECTION */}
       <ParentReviewsSection />

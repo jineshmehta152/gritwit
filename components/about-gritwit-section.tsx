@@ -58,16 +58,16 @@ export function AboutGritWitSection() {
                   Step By Step
                 </span>
                 <br />
-                With A Big Smile &{' '}
+                By{' '}
                 <span className="inline-block bg-teal-600 text-white px-3.5 py-0.5 rounded-2xl font-black shadow-sm transform rotate-1 mt-1">
-                  Real Confidence
+                  Nurturing Curiosity
                 </span>
               </h2>
             </div>
 
             {/* Narrative Paragraph - Conversational */}
             <p className="text-stone-600 text-sm sm:text-base leading-relaxed">
-              At <strong className="text-stone-900">GritWit</strong>, we believe every child has a brilliant detective inside them. Instead of memorising answers for tests, children ages 6–9 discover how to look at clues, test different paths, and celebrate &ldquo;aha!&rdquo; breakthrough moments in joyful, small groups of 4 to 6 friends.
+              At <strong className="text-stone-900">GritWit</strong>, we believe every child is born with the ability to think, question and explore. We nurture this natural curiosity by making children fall in love with questions, not just focus on finding answers. Through playful challenges and meaningful conversations, children aged 6–9 develop four core skills that they can apply to real-life challenges. Along the way, they learn to think for themselves and grow in confidence.
             </p>
 
             {/* 4 Feature Badges Grid */}
@@ -95,10 +95,10 @@ export function AboutGritWitSection() {
                 </div>
                 <div className="space-y-0.5">
                   <h4 className="font-extrabold text-stone-900 text-sm">
-                    20 Adventure Sessions
+                    20 Interactive Online Sessions
                   </h4>
                   <p className="text-xs text-stone-600 leading-relaxed">
-                    Visual puzzles, maze ciphers, and balance scales—no boring worksheets or drills.
+                    Fun thinking challenges, visual puzzles, brain teasers and lively discussions that keep children curious, engaged and learning—beyond worksheets and rote practice.
                   </p>
                 </div>
               </div>

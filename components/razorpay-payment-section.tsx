@@ -459,10 +459,6 @@ export function RazorpayPaymentSection() {
                 </>
               )}
             </Button>
-
-            <p className="text-[11px] text-center text-stone-500">
-              100% Satisfaction Guarantee: If after Session 01 (Thinker Check-In) you feel GritWit is not the right fit for your child, receive a full no-questions-asked refund.
-            </p>
           </form>
         ) : (
           /* Payment Success State */

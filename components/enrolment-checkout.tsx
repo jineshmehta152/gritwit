@@ -327,10 +327,6 @@ export function EnrolmentCheckoutSection() {
                 </>
               )}
             </Button>
-
-            <p className="text-[11px] text-center text-stone-500">
-              100% Satisfaction Guarantee: If after the Session 01 Thinker Check-In you feel GritWit is not the right fit for your child, receive a full no-questions-asked refund.
-            </p>
           </form>
         ) : (
           /* Payment Success Confirmation */

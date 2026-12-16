@@ -58,10 +58,6 @@ export default function ContactPage() {
     {
       q: "What if my child feels shy or hesitates to speak up?",
       a: "Our pods are purposefully small (never 20+ children) so our certified educators can provide warm, gentle Socratic encouragement. Shy children flourish quickly because everyone gets equal speaking time with zero judgment."
-    },
-    {
-      q: "What is your refund policy if we decide to enrol?",
-      a: "We offer a 100% money-back guarantee. If after Session 01 (Thinker Check-In) you feel the programme is not the right fit for your child, simply let us know before Session 02 for a complete, no-questions-asked refund."
     }
   ]
 

@@ -13,11 +13,11 @@ export function GritwitLogo({
   return (
     <Link href="/" className={`inline-flex items-center gap-2.5 sm:gap-3 group ${className}`}>
       {/* Brand Logo Emblem */}
-      <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-2xl overflow-hidden shadow-sm border border-stone-200/80 bg-white p-0.5 shrink-0 group-hover:scale-105 transition-transform duration-300">
+      <div className="relative w-10 h-10 sm:w-11 sm:h-11 rounded-2xl overflow-hidden shadow-sm border border-stone-200/80 bg-[#fbf9f5] p-0.5 shrink-0 group-hover:scale-105 transition-transform duration-300">
         <img
-          src="/gritwit/logo.png"
-          alt="GritWit Logo Emblem"
-          className="w-full h-full object-contain"
+          src="/gritwit/witty-character.jpg"
+          alt="GritWit Witty Mascot"
+          className="w-full h-full object-contain rounded-xl"
         />
       </div>
 
@@ -31,7 +31,7 @@ export function GritwitLogo({
         </div>
         {variant !== 'compact' && (
           <span className={`text-[10px] tracking-wider font-semibold uppercase ${isWhite ? 'text-slate-300' : 'text-slate-500'}`}>
-            Playful Thinking Space
+            Where Curious Minds Grow
           </span>
         )}
       </div>

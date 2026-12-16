@@ -381,7 +381,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3. A PERSONAL NOTE FROM THE EDUCATOR */}
+      {/* 3. MEET THE FOUNDER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-gradient-to-br from-amber-50/90 via-orange-50/40 to-teal-50/60 rounded-3xl p-8 sm:p-14 text-stone-900 shadow-xl border border-amber-200/90 relative overflow-hidden">
           
@@ -393,17 +393,17 @@ export default function AboutPage() {
               <div className="relative w-60 h-60 sm:w-68 sm:h-68 rounded-3xl overflow-hidden border-4 border-white shadow-xl bg-amber-100 group">
                 <img
                   src="/gritwit/educator-founder.jpg"
-                  alt="Educator and founder of GritWit"
+                  alt="Miloni Makwana - Founder, GritWit"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
-              <div className="mt-5 space-y-1">
-                <h3 className="text-2xl font-black text-stone-900">A Message From the Educator</h3>
-                <p className="text-amber-800 font-extrabold text-sm">Founder & Learning Mentor</p>
+              <div className="mt-5 space-y-1.5">
+                <h3 className="text-2xl font-black text-stone-900">Miloni Makwana</h3>
+                <p className="text-amber-800 font-extrabold text-sm">Founder, GritWit | Educator | Lifelong Learner</p>
                 <div className="pt-2 flex items-center justify-center gap-2 text-xs font-semibold text-stone-600">
-                  <GraduationCap className="w-4 h-4 text-teal-600" />
-                  <span>Passionate about how young minds think and grow</span>
+                  <GraduationCap className="w-4 h-4 text-teal-600 shrink-0" />
+                  <span>M.A. Education, TISS Mumbai &bull; Riverside School, Ahmedabad</span>
                 </div>
               </div>
             </div>
@@ -411,22 +411,31 @@ export default function AboutPage() {
             <div className="lg:col-span-7 space-y-5">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-amber-300 text-xs font-bold text-amber-900 shadow-2xs">
                 <Sparkles className="w-4 h-4 text-amber-500" />
-                <span>Why I Started GritWit</span>
+                <span>Meet the Founder</span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight leading-tight">
-                &ldquo;Children don&apos;t need more pressure. They need the freedom to wonder.&rdquo;
+                Meet Miloni Makwana
               </h2>
 
               <div className="space-y-4 text-stone-700 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  As an educator, I kept noticing the same heartbreaking moment: a bright 7-year-old would look at an unfamiliar problem and instantly freeze. Not because they couldn&apos;t solve it, but because they had been conditioned to believe that not knowing the answer right away was a failure.
+                  Miloni is an educator with over five years of experience working closely with children across different age groups. With a Bachelor&rsquo;s degree in Political Science and a Master&rsquo;s in Education from TISS, Mumbai, she brings together her understanding of education, child development and the everyday realities of the classroom.
                 </p>
                 <p>
-                  Real thinking is different. It is curious, playful, and patient. When children are given permission to say, <em>&ldquo;I don&apos;t know yet, but let me try this clue,&rdquo;</em> something magical happens—their eyes light up, and their natural intelligence takes over.
+                  Currently teaching at Riverside School, Ahmedabad, Miloni has spent years observing how children learn, question, reason, make connections and respond to challenges. Her professional development includes Harvard coursework, along with facilitating teacher development and parent workshops.
                 </p>
                 <p>
-                  I created GritWit to be that safe, joyful space. A place where children learn to enjoy the challenge, support their friends, and build a quiet confidence that serves them far beyond any classroom.
+                  Her journey as an educator has led her to one important belief: children need opportunities not just to learn answers, but to develop the ability to find them.
+                </p>
+                <p>
+                  She believes intellectual growth and human values go hand in hand, nurturing children who think critically, embrace different perspectives and act with empathy.
+                </p>
+                <p>
+                  This belief inspired her to create GritWit &mdash; a space where children are encouraged to think independently, stay curious, embrace challenges and grow into thoughtful individuals.
+                </p>
+                <p className="font-semibold text-stone-900">
+                  Because the goal isn&rsquo;t simply to raise children who know more, but children who can think deeply and engage meaningfully with the world around them.
                 </p>
               </div>
 
@@ -445,6 +454,65 @@ export default function AboutPage() {
               </div>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* 3.5 THE SCIENCE & THEORIES BEHIND GRITWIT */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-white rounded-3xl p-8 sm:p-14 border border-teal-200/80 shadow-sm space-y-10">
+          <div className="text-center max-w-3xl mx-auto space-y-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-teal-800 bg-teal-100 px-3.5 py-1.5 rounded-full border border-teal-200">
+              The Science Behind GritWit
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+              Research-Backed Learning Theories
+            </h2>
+            <p className="text-sm sm:text-base text-stone-600 leading-relaxed">
+              Every puzzle, question, and conversation in GritWit is grounded in proven developmental psychology and educational research—translated into joyful play for ages 6–9.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-6 sm:p-7 rounded-3xl bg-amber-50/60 border border-amber-200/80 space-y-2.5">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 bg-amber-200/70 px-3 py-1 rounded-full">
+                <span>Jean Piaget • Concrete Operational Stage</span>
+              </div>
+              <h3 className="text-lg font-black text-stone-900">Learning Through Concrete Discovery (Ages 6–9)</h3>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Between ages 6 and 9, children transition into logical, hands-on reasoning—understanding cause and effect, classification, and patterns best when they can manipulate clues and test ideas themselves.
+              </p>
+            </div>
+
+            <div className="p-6 sm:p-7 rounded-3xl bg-teal-50/60 border border-teal-200/80 space-y-2.5">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-teal-900 bg-teal-200/70 px-3 py-1 rounded-full">
+                <span>Lev Vygotsky • Zone of Proximal Development</span>
+              </div>
+              <h3 className="text-lg font-black text-stone-900">Guided Scaffolding in Small Pods</h3>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Children grow fastest when a challenge sits just beyond what they can do alone, supported by timely nudges from an educator and peer dialogue in small groups of 4–6 thinkers.
+              </p>
+            </div>
+
+            <div className="p-6 sm:p-7 rounded-3xl bg-orange-50/60 border border-orange-200/80 space-y-2.5">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-orange-900 bg-orange-200/70 px-3 py-1 rounded-full">
+                <span>Bloom&rsquo;s Taxonomy &amp; Socratic Inquiry</span>
+              </div>
+              <h3 className="text-lg font-black text-stone-900">Moving Beyond Recall to Deep Reasoning</h3>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Instead of memorizing single answers, children practice higher-order thinking—analyzing clues, comparing perspectives, asking &ldquo;Why?&rdquo; and &ldquo;What if?&rdquo;, and explaining their reasoning aloud.
+              </p>
+            </div>
+
+            <div className="p-6 sm:p-7 rounded-3xl bg-emerald-50/60 border border-emerald-200/80 space-y-2.5">
+              <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-emerald-900 bg-emerald-200/70 px-3 py-1 rounded-full">
+                <span>Carol Dweck • Growth Mindset &amp; SEL</span>
+              </div>
+              <h3 className="text-lg font-black text-stone-900">Resilience, Curiosity &amp; Human Values</h3>
+              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+                Treating mistakes as helpful clues reduces fear of failure and builds persistence, while social-emotional reflection nurtures empathy, active listening, and thoughtful character.
+              </p>
+            </div>
           </div>
         </div>
       </section>

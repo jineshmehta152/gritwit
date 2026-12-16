@@ -33,19 +33,6 @@ export function ProgrammeJourneySection() {
     },
     {
       stepNumber: "03",
-      sessionTag: "SESSIONS 7, 13 & 19",
-      title: "Witty's Quest Days",
-      subtitle: "Fun Mystery Challenges",
-      desc: "No lectures ever! Kids use all their puzzle-cracking superpowers in escape quests, riddle vaults, and team treasure hunts.",
-      icon: Sparkles,
-      accentColor: "orange",
-      badgeColor: "bg-orange-100 text-orange-900 border-orange-200",
-      iconBg: "bg-orange-500 text-white shadow-orange-500/20",
-      borderHover: "hover:border-orange-400",
-      takeaway: "Big Celebration & Aha! Moments"
-    },
-    {
-      stepNumber: "04",
       sessionTag: "SESSION 20",
       title: "Parent Celebration",
       subtitle: "See Their Growth",
@@ -87,7 +74,7 @@ export function ProgrammeJourneySection() {
           {/* Subtle Horizontal Connecting Line for Desktop */}
           <div className="hidden lg:block absolute top-12 left-16 right-16 h-0.5 bg-gradient-to-r from-teal-200 via-amber-200 to-orange-200 -z-0" />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7 relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 relative z-10">
             {steps.map((step, idx) => {
               const Icon = step.icon
 

@@ -15,7 +15,7 @@ export default function TermsPage() {
         badge="Terms of Service & Cohort Guidelines"
         title="GritWit Platform"
         titleHighlight="Terms & Conditions."
-        description="Official terms of service, pod participation standards, refund guarantee conditions, and intellectual property rights for the GritWit cognitive enrichment programme."
+        description="Official terms of service, pod participation standards, enrolment policies, and intellectual property rights for the GritWit cognitive enrichment programme."
         bgImage="/gritwit/skill-comprehension.jpg"
         breadcrumbs={[
           { label: 'Home', href: '/' },
@@ -24,7 +24,7 @@ export default function TermsPage() {
         stats={[
           { label: 'Updated', value: 'November 2026' },
           { label: 'Protection', value: '100% Student Safety' },
-          { label: 'Policy', value: 'Session 01 Guarantee' }
+          { label: 'Format', value: 'Small Interactive Pods' }
         ]}
         themeColor="teal"
       />

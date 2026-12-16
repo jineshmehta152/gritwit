@@ -95,15 +95,11 @@ export function HomeFaqSection() {
       ]
     },
     {
-      id: "guarantee",
-      name: "Fees & Guarantee",
+      id: "enrolment",
+      name: "Fees & Enrolment",
       icon: ShieldCheck,
-      tagline: "Transparent fees & 100% money-back policy",
+      tagline: "Transparent fees & simple enrolment",
       questions: [
-        {
-          question: "What is your 100% Satisfaction Guarantee?",
-          answer: "We want every parent to be completely confident. If after Session 01 (Thinker Check-In) you feel that GritWit is not the right developmental fit for your child, simply notify us before Session 02 and you will receive a full 100% refund."
-        },
         {
           question: "How does enrolment and payment work?",
           answer: "You can book a free educator call first to understand if GritWit matches your child's developmental stage. Once you decide to enrol, our team shares a secure direct invoice link supporting UPI, Cards, and NetBanking."
