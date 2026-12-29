@@ -49,7 +49,7 @@ export default function ContactPage() {
     },
     {
       q: "Can we schedule a 1-on-1 discovery call before making any commitment?",
-      a: "Absolutely! We actively encourage parents to hop on a 15-minute informal video call with our lead educator. We discuss your child's thinking habits, current challenges, and identify if GritWit is the right developmental fit."
+      a: "Absolutely! We actively encourage parents to hop on an informal video call with our lead educator. We discuss your child's thinking habits, current challenges, and identify if GritWit is the right developmental fit."
     },
     {
       q: "Are the sessions delivered online or in person?",
@@ -70,7 +70,7 @@ export default function ContactPage() {
         title="Contact &"
         titleHighlight="Parent Enquiries."
         description="Have questions about whether GritWit is right for your child? Talk directly with our educator team or request a personalized cognitive assessment discussion."
-        bgImage="/gritwit/skill-logical-reasoning.jpg"
+        bgImage="/gritwit/mentoring-one-on-one.jpg"
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Contact & Enquiries' }
@@ -442,7 +442,7 @@ export default function ContactPage() {
             </h2>
 
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Every month, our educators form curated pods of 4–6 thinkers for ages 6–9. Schedule an informal 15-minute educator discovery call or explore the full 20-session curriculum today.
+              Every month, our educators form curated pods of 4–6 thinkers for ages 6–9. Schedule an informal educator discovery call or explore the full 20-session curriculum today.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

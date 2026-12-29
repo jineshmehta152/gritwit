@@ -30,11 +30,7 @@ export function HomeFaqSection() {
         },
         {
           question: "How does GritWit differ from a regular tuition centre or coding class?",
-          answer: "Tuition centres primarily drill syllabus answers for upcoming school exams, and coding classes jump straight into computer syntax. GritWit trains the core cognitive architecture that sits beneath all of them: critical thinking, deductive logic, spatial visualisation, and verbal comprehension. We don't focus only on getting the right answer — we teach children how to navigate their way towards it."
-        },
-        {
-          question: "What are Witty's Challenge Days?",
-          answer: "Every 5 sessions (Sessions 7, 13, and 19), children step away from structured learning to compete in pure gamified logic escape rooms and mystery quests. There is no new teaching on these days — just pure thinking, teamwork, and joyful application of the skills learned."
+          answer: "Unlike tuition centres that primarily focus on practising syllabus content and preparing children for school exams, GritWit focuses on developing the foundational thinking skills that support learning across subjects and real-life situations. While coding classes introduce children to programming languages and computer syntax, GritWit strengthens the cognitive skills that help children approach unfamiliar challenges independently. Through critical thinking, logical reasoning, comprehension and problem-solving, we help children understand not just what the answer is, but how to work their way towards it."
         },
         {
           question: "What is the Character Corner in every session?",

@@ -66,7 +66,7 @@ export default function ProgramPage() {
         title="What Children Experience"
         titleHighlight="at GritWit."
         description="A joyful step-by-step journey across 4 thinking areas, featuring 3 Witty Challenge Quests, friendly character chats, and playful puzzles designed specifically for ages 6–9."
-        bgImage="/gritwit/skill-critical-thinking.jpg"
+        bgImage="/gritwit/classroom-discovery.jpg"
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'The Programme & 4 Skills' }

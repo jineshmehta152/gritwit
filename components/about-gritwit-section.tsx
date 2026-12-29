@@ -16,8 +16,8 @@ export function AboutGritWitSection() {
               {/* Outer Glow & Asymmetric Curved Container */}
               <div className="relative rounded-[40px] rounded-tl-[90px] rounded-br-[70px] overflow-hidden shadow-2xl border-4 border-white bg-amber-100 group">
                 <img
-                  src="/gritwit/skill-critical-thinking.jpg"
-                  alt="Children learning cognitive enrichment at GritWit"
+                  src="/gritwit/classroom-craft-2.jpg"
+                  alt="Miloni guiding children through hands-on learning at GritWit"
                   className="w-full h-[360px] sm:h-[420px] object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 via-transparent to-transparent pointer-events-none" />

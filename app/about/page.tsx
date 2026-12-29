@@ -37,9 +37,9 @@ export default function AboutPage() {
   const learningPillars = [
     {
       number: "01",
-      title: "Learning by Doing & Exploring",
+      title: "Learning Through Exploration",
       tag: "Hands-on Puzzles",
-      desc: "Children learn best when they can touch, test, and try things for themselves—not just listen to someone explain an answer.",
+      desc: "Children learn by actively engaging with ideas, exploring possibilities, testing their thinking and trying different approaches—not simply listening to explanations or memorising answers.",
       icon: Layers,
       highlight: "Figuring it out through play"
     },
@@ -225,9 +225,9 @@ export default function AboutPage() {
             <div className="w-12 h-12 rounded-2xl bg-amber-400 text-stone-950 flex items-center justify-center font-black shadow-md shadow-amber-400/20">
               <Brain className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-black text-stone-900">Joyful Puzzles & Logic</h3>
+            <h3 className="text-xl font-black text-stone-900">Engaging Thinking Challenges</h3>
             <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-              No boring worksheets or rote drill. Kids discover spatial shape nets, secret ciphers, balance scales, and story clues through play.
+              No rote drills or repetitive worksheets. Children explore patterns, visual puzzles, brain teasers, word challenges and real-world scenarios through interactive online activities and guided conversations.
             </p>
             <div className="pt-2 text-xs font-bold text-amber-900 flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-amber-600" />
@@ -454,6 +454,190 @@ export default function AboutPage() {
               </div>
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* 3.4 CLASSROOM & WORKSHOP GLIMPSES */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="space-y-6">
+          <div className="text-center max-w-2xl mx-auto space-y-2">
+            <span className="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1.5 rounded-full border border-amber-200">
+              In Practice
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-black text-stone-900 tracking-tight">
+              Moments From Classrooms &amp; Workshops
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-hug.jpg"
+                  alt="Miloni with young learners in the classroom"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Warmth &amp; Belonging</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Safe spaces where every child feels valued</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-whiteboard.jpg"
+                  alt="Interactive classroom inquiry session"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Guided Inquiry</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Encouraging questions over rote answers</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/workshop-thinking.jpg"
+                  alt="Miloni facilitating a Thoughts to Thinking workshop"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Educator Workshops</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Facilitating teacher &amp; parent sessions</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-discussion.jpg"
+                  alt="Circle discussion with students"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Dialogue &amp; Reflection</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Listening, reasoning, and sharing ideas</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/workshop-parents.jpg"
+                  alt="Miloni facilitating a parent and teacher workshop"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Parent &amp; Educator Sessions</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Partnering with adults who nurture young minds</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/mentoring-one-on-one.jpg"
+                  alt="Miloni in a warm 1-on-1 conversation with a child"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Listening With Empathy</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Personal attention that builds trust</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-discovery.jpg"
+                  alt="Miloni leading a Discovery storytelling session"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Discovery &amp; Wonder</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Eager hands, curious questions</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-posters.jpg"
+                  alt="Children creating visual mind-map posters with Miloni"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Creative Thinking Maps</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Turning big ideas into visual stories</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-sensory.jpg"
+                  alt="Hands-on tactile learning with Miloni"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Hands-On Exploration</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Learning by touching, testing, and noticing</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-chart.jpg"
+                  alt="Miloni guiding a lively group thinking activity"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Active Participation</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Every voice encouraged in the circle</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-amber-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/classroom-laughter.jpg"
+                  alt="Miloni laughing with young thinkers during a project"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Joyful Learning</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Curiosity thrives when learning feels fun</p>
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border-2 border-teal-100 shadow-sm bg-white group">
+              <div className="h-56 overflow-hidden">
+                <img
+                  src="/gritwit/outdoor-adventure.jpg"
+                  alt="Miloni supporting a child climbing outdoors"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4">
+                <p className="text-xs font-extrabold text-stone-900">Courage &amp; Grit</p>
+                <p className="text-[11px] text-stone-500 mt-0.5">Gentle support as kids take on challenges</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
